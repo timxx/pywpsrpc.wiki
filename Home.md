@@ -8,7 +8,7 @@ pywpsrpc is python bindings for the **WPS Office for Linux** rpc, which enable y
 
 For some reasons, the pywpsrpc split the *common* module as a shared module for the three main modules. Such as ksoapi, wpsapiex contains in the common module.
 
-For convenience, pywpsrpc provide a wrapper class named RpcProxy to make it easy using the IUnkown object.
+For convenience, pywpsrpc provide a wrapper class named [RpcProxy](./RpcProxy) to make it easy using the IUnkown object.
 
 # Requirements
 
