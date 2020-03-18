@@ -17,7 +17,10 @@ app = RpcProxy(rpc.getWpsApplication())
 To enable exception when call failed, pass **use_exception** as **True** to the RpcProxy constructor.
 
 To access the original object:
-`app._object`
+`app.rpc_object`
+
+To get the previous call result:
+`app.last_error`
 
 ### NOTE:
 
