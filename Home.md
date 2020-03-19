@@ -14,5 +14,6 @@ For convenience, pywpsrpc provide a wrapper class named [RpcProxy](./RpcProxy) t
 
 You must have installed the **WPS Office for Linux** (11.1.0.9080+) and Qt5 to make it works.
 
-You should also installed and use the **pyside2** or **PyQt5**, construct the QCoreApplication. The C++ SDK libs written with Qt5, you may got a warning if you didn't init the QCoreApplication and may not run pywpsrpc as expected.
+The C++ SDK libs written with Qt5, you may got a warning if you didn't init the QCoreApplication and may not run pywpsrpc as expected.
 
+If you don't want use any Qt bindings such as PySide2, you can use the QtApp class from common module.
