@@ -16,4 +16,4 @@ You must have installed the **WPS Office for Linux** (11.1.0.9080+) and Qt5 to m
 
 The C++ SDK libs written with Qt5, you may got a warning if you didn't init the QCoreApplication and may not run pywpsrpc as expected.
 
-If you don't want use any Qt bindings such as PySide2, you can use the QtApp class from common module.
+If you don't want use any Qt bindings such as PySide2, you can use the [QtApp](./QtApp) class from common module.
